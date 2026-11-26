@@ -4,7 +4,7 @@
 
 # The Best Advice I Ever Got
 
-My entry for the make.fun competition "The Best Advice I Ever Got": one sentence, under 200 characters, about the best advice I ever received — from my first boss, over cold coffee early one morning, who told me I was confusing being busy with being useful.
+My entry for the make.fun competition "The Best Advice I Ever Got": one sentence, under 200 characters, about the best advice I ever received — from my first boss, over cold coffee one morning, who told me I was confusing being busy with being useful.
 
 ## What it does
 
